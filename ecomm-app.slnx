@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ecomm-app-mvc/ecomm-app-mvc.csproj" Id="d4b60624-1fee-4f05-98f3-0866ded0c15c" />
+  <Project Path="ecomm-app/ecomm-app.csproj" />
+</Solution>

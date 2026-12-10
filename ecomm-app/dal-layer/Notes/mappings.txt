@@ -1,0 +1,18 @@
+Key Relationships Summary
+ 
+User → Orders (1:N)
+
+User → Cart (1:N or 1:1 depending design)
+
+Cart → CartItems (1:N)
+
+Order → OrderItems (1:N)
+
+Product → Category (N:1)
+
+Product → Images (1:N)
+
+Order → Payment (1:1)
+
+Order → Shipment (1:1)
+ 

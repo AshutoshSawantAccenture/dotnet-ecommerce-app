@@ -1,0 +1,222 @@
+﻿:root {
+  --neo-black: #1a1a1a;
+  --neo-white: #ffffff;
+  --neo-grey-dark: #333333;
+  --neo-grey: #666666;
+  --neo-grey-light: #cccccc;
+  --neo-grey-lighter: #eeeeee;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--neo-grey-lighter);
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+.row {
+  width: 100%;
+  max-width: 600px;
+  margin: 0px auto 0;
+  padding: 0 20px;
+}
+
+.col-md-4 {
+  background: var(--neo-white);
+  padding: 50px 40px;
+  border: 6px solid var(--neo-black);
+  border-radius: 20px;
+  width: 100%;
+  box-shadow: 12px 12px 0px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  margin-bottom: 0;
+}
+
+.col-md-4:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 15px 15px 0px rgba(0, 0, 0, 0.25);
+}
+
+h4 {
+  text-align: left;
+  color: var(--neo-black);
+  margin-top: 7vh;
+  font-weight: 900;
+  font-size: 32px;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+
+hr {
+  border: none;
+  border-top: 4px solid var(--neo-black);
+  width: 100px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 700;
+  color: var(--neo-black);
+  margin-bottom: 8px;
+  display: block;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-group input.form-control {
+  background: var(--neo-white);
+  border: 3px solid var(--neo-black);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--neo-black);
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.form-group input.form-control::placeholder {
+  color: var(--neo-grey);
+}
+
+.form-group input.form-control:focus {
+  background: var(--neo-grey-lighter);
+  border-color: var(--neo-black);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+  outline: none;
+  transform: scale(1.02);
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--neo-black);
+  border: 4px solid var(--neo-black);
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--neo-white);
+  transition: all 0.2s ease;
+  margin-top: 15px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.2);
+  border: 4px solid var(--neo-black);
+  background: var(--neo-white);
+  color: var(--neo-black);
+}
+
+.btn-primary:active {
+  transform: translate(0px, 0px);
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+}
+
+.text-danger {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+  font-weight: 700;
+}
+
+div > a {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  color: var(--neo-black);
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 12px 20px;
+  border: 3px solid var(--neo-black);
+  background: var(--neo-white);
+  border-radius: 8px;
+}
+
+div > a:hover {
+  background: var(--neo-black);
+  color: var(--neo-white);
+  border-color: var(--neo-black);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+}
+
+/* Register Redirect Section */
+.register-redirect {
+  margin-top: 20px;
+  text-align: center;
+  padding-top: 15px;
+  border-top: 2px solid var(--neo-grey-light);
+}
+
+.register-redirect p {
+  color: var(--neo-grey);
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.register-link {
+  color: var(--neo-black);
+  text-decoration: none;
+  font-weight: 800;
+  transition: all 0.2s ease;
+  border-bottom: 2px solid var(--neo-black);
+  padding-bottom: 2px;
+}
+
+.register-link:hover {
+  color: var(--neo-grey-dark);
+  border-bottom-color: var(--neo-grey-dark);
+}
+
+/* Validation Summary */
+div[class*="validation-summary"] {
+  background: var(--neo-grey-lighter);
+  border: 3px solid var(--neo-black);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: var(--neo-black);
+}
+
+@media (max-width: 768px) {
+  .col-md-4 {
+    padding: 35px 25px;
+    border-width: 5px;
+  }
+
+  h4 {
+    font-size: 24px;
+  }
+
+  .row {
+    margin-top: 50px;
+  }
+}
